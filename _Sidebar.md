@@ -6,6 +6,7 @@
 * [Workspaces][workspaces]
 * [Templates][templates]
 * [Detection Algorithms][detectionalgorithms]
+* [Results][results]
 
 [home]: https://github.com/hundredhenry/Sherlock-2025/wiki
 [gettingstarted]: https://github.com/hundredhenry/Sherlock-2025/wiki/Getting-Started
@@ -14,3 +15,4 @@
 [workspaces]: https://github.com/hundredhenry/Sherlock-2025/wiki/Workspaces
 [templates]: https://github.com/hundredhenry/Sherlock-2025/wiki/Templates
 [detectionalgorithms]: https://github.com/hundredhenry/Sherlock-2025/wiki/Detection-Algorithms
+[results]: https://github.com/hundredhenry/Sherlock-2025/wiki/Results
