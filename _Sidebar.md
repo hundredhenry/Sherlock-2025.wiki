@@ -1,0 +1,10 @@
+# Sherlock 2025
+* [Home][home]
+* [Getting Started][gettingstarted]
+* [Logging In][loggingin]
+* [Dashboard][dashboard
+
+[home]: https://github.com/hundredhenry/Sherlock-2025/wiki
+[gettingstarted]: https://github.com/hundredhenry/Sherlock-2025/wiki/Getting-Started
+[loggingin]: https://github.com/hundredhenry/Sherlock-2025/wiki/Logging-In
+[dashboard]: https://github.com/hundredhenry/Sherlock-2025/wiki/Dashboard
