@@ -1,3 +1,1 @@
-Welcome to the Sherlock-2025 wiki.
-
-
+Sherlock is a source code plagiarism detection tool designed for educators. It allows you to upload student code submissions, run configurable plagiarism detection algorithms, and review detailed results all through a web-based interface or a command-line interface.
