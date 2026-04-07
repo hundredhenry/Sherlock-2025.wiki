@@ -7,6 +7,7 @@
 * [Templates][templates]
 * [Detection Algorithms][detectionalgorithms]
 * [Results][results]
+* [Command Line Interface][cli]
 
 [home]: https://github.com/hundredhenry/Sherlock-2025/wiki
 [gettingstarted]: https://github.com/hundredhenry/Sherlock-2025/wiki/Getting-Started
@@ -16,3 +17,4 @@
 [templates]: https://github.com/hundredhenry/Sherlock-2025/wiki/Templates
 [detectionalgorithms]: https://github.com/hundredhenry/Sherlock-2025/wiki/Detection-Algorithms
 [results]: https://github.com/hundredhenry/Sherlock-2025/wiki/Results
+[cli]: https://github.com/hundredhenry/Sherlock-2025/wiki/Command-Line-Interface
