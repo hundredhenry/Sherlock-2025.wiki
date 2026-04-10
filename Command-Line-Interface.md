@@ -31,7 +31,6 @@ All template commands begin with `template`.
 | `template viewDetectors -l=<language>` | List available detectors for a language | `template viewDetectors -l=Java` |
 | `template viewDetectors -t=<template>` | List detectors in a template | `template viewDetectors -t="Strict Check"` |
 | `template setDetectors -t=<template> -d=<detectors>` | Enable detectors (comma-separated) | `template setDetectors -t="Strict Check" -d=NGramDetector,ASTDetector` |
-| `template viewParameters -t=<template>` | View detector parameters | `template viewParameters -t="Strict Check"` |
 | `template setPreProcessingParameters -t=<template> -d=<detector> -p=<param>=<value>` | Set preprocessing parameter | `template setPreProcessingParameters -t="Strict Check" -d=NGramDetector -p="N-Gram Size"=10` |
 | `template setPostProcessingParameters -t=<template> -d=<detector> -p=<param>=<value>` | Set postprocessing parameter | `template setPostProcessingParameters -t="Strict Check" -d=NGramDetector -p=Threshold=0.9` |
 | `template update -t=<template> -n=<newName>` | Rename a template | `template update -t="Strict Check" -n="Very Strict Check"` |
