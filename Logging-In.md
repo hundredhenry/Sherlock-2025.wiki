@@ -7,10 +7,10 @@ When running Sherlock locally (desktop mode), you are logged in automatically. A
 When Sherlock is deployed as a server, you will see a login page at the root URL.
 
 1. Open your browser and navigate to the server address (e.g. `http://your-server:2218`).
-2. Click Login in the navigation bar (or you will be redirected automatically).
+2. Click **Login** in the navigation bar (or you will be redirected automatically).
 3. Enter your email address and password.
-4. Optionally check Remember me to stay logged in across browser sessions.
-5. Click Login.
+4. Optionally check **Remember me** to stay logged in across browser sessions.
+5. Click **Login**.
 
 If you do not have an account, contact your server administrator. Only administrators can create new accounts.
 
