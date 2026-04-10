@@ -1,43 +1,32 @@
-The CLI provides all major Sherlock features without a browser. Start it with:
+# Sherlock CLI Reference Guide
 
-```bash
-java -jar build/out/Sherlock-release.jar --cli
-```
+This guide provides a quick reference and usage examples for all commands available in the Sherlock Command-Line Interface.
 
-### Workspace Commands
+## Dashboard
+| Command | Arguments / Flags | Description | Example |
+| :--- | :--- | :--- | :--- |
+| `dashboard` | None | Displays user statistics, owned workspaces, and submissions. | `dashboard` |
 
-All workspace commands begin with `workspace`.
-
-| Command | Description | Example |
-|---------|-------------|---------|
-| `workspace list` | List all your workspaces | `workspace list` |
-| `workspace create -n=<name> -l=<language>` | Create a new workspace | `workspace create -n="CS101 HW3" -l=Java` |
-| `workspace view <name>` | View workspace details | `workspace view "CS101 HW3"` |
-| `workspace files <name>` | List all submissions in a workspace | `workspace files "CS101 HW3"` |
-| `workspace update <name> -l=<language>` | Change workspace language | `workspace update "CS101 HW3" -l=Haskell` |
-| `workspace run -w=<workspace> -t=<template>` | Run analysis on a workspace with a template | `workspace run -w="CS101 HW3" -t="Strict Check"` |
-| `workspace jobs <name>` | View running/finished analysis jobs | `workspace jobs "CS101 HW3"` |
-| `workspace delete <name>` | Delete a workspace and all its data | `workspace delete "CS101 HW3"` |
-
-### Template Commands
-
-All template commands begin with `template`.
-
-| Command | Description | Example |
-|---------|-------------|---------|
-| `template create -n=<name> -l=<language>` | Create a new empty template | `template create -n="Strict Check" -l=Java` |
-| `template listTemplates` | List all your templates | `template listTemplates` |
-| `template viewDetails -t=<template>` | View template details | `template viewDetails -t="Strict Check"` |
-| `template viewDetectors -l=<language>` | List available detectors for a language | `template viewDetectors -l=Java` |
-| `template viewDetectors -t=<template>` | List detectors in a template | `template viewDetectors -t="Strict Check"` |
-| `template setDetectors -t=<template> -d=<detectors>` | Enable detectors (comma-separated) | `template setDetectors -t="Strict Check" -d=NGramDetector,ASTDetector` |
-| `template setPreProcessingParameters -t=<template> -d=<detector> -p=<param>=<value>` | Set preprocessing parameter | `template setPreProcessingParameters -t="Strict Check" -d=NGramDetector -p="N-Gram Size"=10` |
-| `template setPostProcessingParameters -t=<template> -d=<detector> -p=<param>=<value>` | Set postprocessing parameter | `template setPostProcessingParameters -t="Strict Check" -d=NGramDetector -p=Threshold=0.9` |
-| `template update -t=<template> -n=<newName>` | Rename a template | `template update -t="Strict Check" -n="Very Strict Check"` |
-| `template delete -t=<template>` | Delete a template | `template delete -t="Old Template"` |
-
-### Dashboard Command
-
-| Command | Description |
-|---------|-------------|
-| `dashboard` | Show summary statistics (total workspaces and submissions) |
+## Workspaces
+| Command | Arguments / Flags | Description | Example |
+| :--- | :--- | :--- | :--- |
+| `workspace list` | None | Lists all available workspaces. | `workspace list` |
+| `workspace create` | `-n=<name>`<br>`-l=<language>` | Creates a new empty workspace. | `workspace create -n=Assignment1 -l=java` |
+| `workspace update` | `-c=<current>`<br>`-l=<new_lang>`<br>`-n=<new_name>` | Updates name or language of a workspace. | `workspace update -c=Assignment1 -n=FinalProject` |
+| `workspace view` | `-n=<name>`<br>`-f` (files)<br>`-s` (submissions) <br>`-r` (results) | Displays workspace details, files, submissions, or job results. | `workspace view -n=Assignment1 -r` |
+| `workspace delete` | `-n=<name>` | Deletes a workspace and its data. | `workspace delete -n=Assignment1` |
+| `workspace files` | `-n=<name>`<br>`-a=<path>` (add)<br>`-c` (clear)<br>`-d=<file>` (delete) | Manages files (add path, delete specific, or clear all). | `workspace files -n=Assignment1 -a=./src/data` |
+| `workspace run` | `-n=<name>`<br>`-t=<template>` | Executes a job using a template. | `workspace run -n=Assignment1 -t=JavaStrict` |
+| `workspace jobs` | `-n=<name>` (required)<br>`-j=<job_id>` (required)<br>`-d` (delete)<br>`-s` (scores)<br>`-r=<sub_id>` (report)<br>`-t=<threshold>` | Manages workspace jobs. Allows for deleting a job, viewing all submission match scores, or generating a detailed PDF plagiarism report for a specific submission using a similarity threshold. | `workspace jobs -n=Assignment1 -j=101 -r=505 -t=85` |
+## Templates
+| Command | Arguments / Flags | Description | Example |
+| :--- | :--- | :--- | :--- |
+| `template list` | None | Lists all detector templates. | `template list` |
+| `template create` | `-n=<name>`<br>`-l=<language>` | Creates a new detector template. | `template create -n=JavaStrict -l=java` |
+| `template update` | `-t=<name>`<br>`-l=<new_lang>`<br>`-n=<new_name>` | Updates template name or language. | `template update -t=JavaStrict -n=JavaNGram` |
+| `template view` | `-t=<name>` | Displays template detectors and parameters. | `template view -t=JavaStrict` |
+| `template delete` | `-n=<name>` | Deletes the specified template. | `template delete -n=JavaStrict` |
+| `template viewDetectors` | `-t=<name>`<br>`-l=<language>` | Lists detectors by template or language. | `template viewDetectors -l=java` |
+| `template updateDetectors` | `-t=<name>`<br>`<detector>=True/False` | Enables/disables a detector in a template. | `template updateDetectors -t=JavaStrict N-Gram=TRUE` |
+| `template setPreProcessingParameters` | `-d=<det>`<br>`-t=<tem>`<br>`<p>=<v>` | Sets pre-processing parameters for a detector. | `template setPreProcessingParameters -d=NGram -t=JavaStrict window=5` |
+| `template setPostProcessingParameters` | `-d=<det>`<br>`-t=<tem>`<br>`<p>=<v>` | Sets post-processing parameters for a detector. | `template setPostProcessingParameters -d=NGram -t=JavaStrict threshold=0.8` |
