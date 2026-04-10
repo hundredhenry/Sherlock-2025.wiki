@@ -1,7 +1,7 @@
 ## System Requirements
 
-- **Java Development Kit (JDK) 25** or newer
-- **Gradle 9.2.1** (included in the repository via the Gradle Wrapper, no separate install needed)
+- Java Development Kit (JDK) 25 or newer
+- Gradle 9.2.1 (included in the repository via the Gradle Wrapper, no separate install needed)
 - A modern web browser (Chrome, Firefox, Edge, or Safari) for the web interface
 - Sufficient RAM and CPU for processing large submission sets (varies with dataset size and detector choice)
 
@@ -33,15 +33,15 @@
 Desktop mode is the simplest way to use Sherlock. It runs a local web server and opens
 a browser window automatically. 
 
-**Option A — Double-click the JAR:**
+Option A - Double-click the JAR:
 Navigate to `build/out/` and double-click `Sherlock-release.jar`. A splash screen will appear, and your default browser will open to `http://localhost:2218`.
 
-**Option B — Run from the command line:**
+Option B - Run from the command line:
 ```bash
 java -jar build/out/Sherlock-release.jar
 ```
 
-**Option C — Run directly with Gradle (no build required):**
+Option C: Run directly with Gradle (no build required):
 ```bash
 ./gradlew bootRun
 ```
@@ -50,7 +50,7 @@ Ideal for development, enables live template reloading and detailed console logg
 In desktop mode:
 - Sherlock runs on **port 2218** by default.
 - A local H2 database is created automatically at `~/sherlock-web`.
-- You are **logged in automatically** (no username or password is needed).
+- You are logged in automatically (no username or password is needed).
 - All data is stored locally on your machine.
 
 ## Running Sherlock (CLI Mode)
@@ -67,10 +67,10 @@ This starts an interactive command-line session.
 
 Server mode allows multiple users to access a shared Sherlock instance over a network.
 
-**Deploying the WAR file:**
+Deploying the WAR file:
 Deploy `Sherlock-release.war` to a Java servlet container such as Apache Tomcat.
 
-**First-time setup:**
+First-time setup:
 When the server starts for the first time, a default administrator account is created:
 
 | Property | Default Value |
@@ -80,7 +80,7 @@ When the server starts for the first time, a default administrator account is cr
 
 > **Important:** Change the default admin password immediately after your first login. Navigate to **Account Settings -> Password**.
 
-**Server configuration** is controlled via `application-server.properties`. Key settings you should review:
+Server configuration is controlled via `application-server.properties`. Key settings you should review:
 
 | Setting | Description | Default |
 |---------|-------------|---------|
