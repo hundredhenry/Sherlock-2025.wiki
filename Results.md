@@ -22,7 +22,7 @@ At the top of the results page, a **score distribution graph** visualises how pl
 
 ### Network Graph
 
-The **Network Graph** provides an interactive visual map of plagiarism relationships between submissions.
+The Network Graph provides an interactive visual map of plagiarism relationships between submissions.
 
 To open it, click the **Network** button on the results overview page.
 
@@ -59,9 +59,9 @@ To compare two specific submissions in detail:
 
 The comparison view shows:
 - Two code panels side by side, one for each submission.
-- **Highlighted sections** mark the code segments that matched.
-- A **match info panel** at the bottom shows details about the current match (reason, score).
-- **Previous/Next** buttons let you step through each match.
+- Highlighted sections mark the code segments that matched.
+- A match info panel at the bottom shows details about the current match (reason, score).
+- **Previous**/**Next** buttons let you step through each match.
 
 **Controls:**
 - **Expand Left / Expand Right**: Maximise one panel for easier reading.
