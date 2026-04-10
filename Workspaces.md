@@ -1,8 +1,8 @@
 ### What is a Workspace?
-A **workspace** represents a single piece of coursework or assignment. It contains all the student submissions that you want to check for plagiarism against each other. For example, if you assign a Java programming exercise to a class of 50 students, you would create one workspace for that exercise and upload all 50 student submissions into it.
+A workspace represents a single piece of coursework or assignment. It contains all the student submissions that you want to check for plagiarism against each other. For example, if you assign a Java programming exercise to a class of 50 students, you would create one workspace for that exercise and upload all 50 student submissions into it.
 
-- Each workspace is tied to a **single programming language** (e.g. Java or Haskell).
-- Submissions within a workspace are only compared **against each other**. Sherlock does not check against online sources or submissions from other workspaces.
+- Each workspace is tied to a single programming language (e.g. Java or Haskell).
+- Submissions within a workspace are only compared against each other. Sherlock does not check against online sources or submissions from other workspaces.
 - You can run multiple analyses on the same workspace using different templates (detection configurations).
 
 ### Creating a Workspace
@@ -38,8 +38,8 @@ To upload submissions:
 Use this when each student submitted a single source file.
 
 - Click **Choose Files** and select one or more source files (e.g. `.java` files).
-- Each file you select will be treated as a **separate submission** (one file = one student).
-- Select a **duplicate handling** strategy (see below).
+- Each file you select will be treated as a separate submission (one file = one student).
+- Select a duplicate handling strategy.
 - Click **Upload**.
 
 #### Format 2: Single Zip Archive
@@ -48,7 +48,7 @@ Use this when you have a zip file where each top-level entry is a separate stude
 
 - Click **Choose File** and select a `.zip`, `.tar`, `.tar.gz`, or `.tgz` archive.
 - Sherlock will automatically extract the archive and treat each top-level file as a separate submission.
-- Select a **duplicate handling** strategy (see below).
+- Select a duplicate handling strategy.
 - Click **Upload**.
 
 #### Format 3: Folder Upload
@@ -57,7 +57,7 @@ Use this when you have a folder on your computer where each top-level entry repr
 
 - Click **Choose Folder** and select the parent folder containing all student submission folders.
 - Sherlock reads the folder structure: each top-level file is treated as a separate submission.
-- Select a **duplicate handling** strategy (see below).
+- Select a **duplicate handling** strategy.
 - Click **Upload**.
 
 > **Note:** Folder upload uses your browser's folder picker. Not all browsers support this equally but Chrome and Edge have the best support.
@@ -78,18 +78,18 @@ Use this when each student submitted multiple files (e.g. a project with several
 
 Once uploaded, submissions appear in the **Submissions** section of the workspace management page.
 
-**Viewing a submission:**
+Viewing a submission:
 Click on a submission name to see its contents, i.e. a list of all source files belonging to that submission. From here you can:
 - Click on any file to view or download its source code (plain text with line numbers).
 
-**Deleting a submission:**
+Deleting a submission:
 1. Click on the submission you want to delete.
 2. Click the **Delete** button.
 3. Confirm the deletion.
 
 > **Warning:** Deleting a submission will remove all analysis results that involve that submission. Make sure you have saved or printed any reports you need before deleting.
 
-**Deleting an individual file from a submission:**
+Deleting an individual file from a submission:
 1. Click on the submission.
 2. Next to the file you want to remove, click **Delete**.
 3. Confirm the deletion.
@@ -99,7 +99,7 @@ Click on a submission name to see its contents, i.e. a list of all source files 
 Once you have uploaded submissions and created at least one template:
 
 1. On the workspace management page, find the **Run Analysis** section.
-2. Select a **template** from the dropdown. Only templates that match the workspace's language will appear.
+2. Select a template from the dropdown. Only templates that match the workspace's language will appear.
 3. Click **Run**.
 
 The analysis is added to the task queue. You can monitor its progress from the dashboard or from the workspace's **Results** section.
