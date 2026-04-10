@@ -1,14 +1,14 @@
 ### What is a Template?
 
-A **template** is a saved configuration for plagiarism detection. It defines:
+A template is a saved configuration for plagiarism detection. It defines:
 
-- Which **detectors** (algorithms) to run
-- What **parameters** each detector uses (e.g. sensitivity thresholds, n-gram sizes)
-- Which **programming language** it applies to
+- Which detectors (algorithms) to run
+- What parameters each detector uses (e.g. sensitivity thresholds, n-gram sizes)
+- Which programming language it applies to
 
 You can think of a template as a "recipe" for how Sherlock should look for plagiarism. You create templates once and then apply them to any workspace that shares the same language.
 
-Templates are **independent** of results; modifying or deleting a template does not affect past analysis results. However, if you re-run an analysis, it will use the current template settings.
+Templates are independent of results; modifying or deleting a template does not affect past analysis results. However, if you re-run an analysis, it will use the current template settings.
 
 ### Creating a Template
 
@@ -25,8 +25,8 @@ Templates are **independent** of results; modifying or deleting a template does 
 
 From the **Templates** page, click on any template to open its management page. Here you can:
 
-- **Edit details**: Change the template name and language.
-- **Manage detectors**: Add or remove detectors, and adjust their parameters.
+- Edit details: Change the template name and language.
+- Manage detectors: Add or remove detectors, and adjust their parameters.
 
 ### Configuring Detectors and Parameters
 
@@ -49,7 +49,7 @@ Public templates are useful in a server environment where an administrator wants
 
 ### Copying and Deleting Templates
 
-**Copying a template:**
+Copying a template:
 On the template management page, click **Copy**. This creates a duplicate of the template with all the same detectors and parameters, which you can then modify independently.
 
 This is especially useful for creating variations of a base configuration (e.g. "Strict" vs. "Lenient" versions).
