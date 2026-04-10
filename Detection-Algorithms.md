@@ -39,3 +39,10 @@ The Variable Name Detector extracts all variable names from each submission and 
 **When to use:** This is a lightweight supplementary detector. It is most useful when combined with the other detectors, as matching variable names alone are only weakly indicative of plagiarism.
 
 **Available for:** Java only (Haskell variable extraction is not currently supported).
+
+### File Name Matching Parameter
+
+A parameter shared by all detectors, and by default, enabled.
+
+| Parameter | Default | Range | Description |
+| **Match by Filename Only** | Enabled (1) | 0 or 1 | When **enabled** (1), pairs of files are only compared if their filenames are the same. When disabled (0), all possible combinations of files from all submissions are compared with eachother, regardless of filename. Useful when you know that each submission will only have a known set of files with the same name.
