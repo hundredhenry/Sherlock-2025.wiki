@@ -46,4 +46,4 @@ A parameter shared by all detectors, and by default, enabled.
 
 | Parameter | Default | Range | Description |
 |-----------|---------|-------|-------------|
-| **Match by Filename Only** | Enabled (1) | 0 or 1 | When **enabled** (1), pairs of files are only compared if their filenames are the same. When **disabled** (0), all possible combinations of files from all submissions are compared with eachother, regardless of filename. Useful when you know that each submission will only have a known set of files with the same name. |
+| **Match by Filename Only** | Disabled (0) | 0 or 1 | When **enabled** (1), pairs of files are only compared if their filenames are the same. When **disabled** (0), all possible combinations of files from all submissions are compared with eachother, regardless of filename. Useful when you know that each submission will only have a known set of files with the same name. |
