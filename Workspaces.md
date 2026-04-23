@@ -74,6 +74,10 @@ Use this when each student submitted multiple files (e.g. a project with several
 - Make sure your submissions contain only source files in the language matching the workspace (e.g. only `.java` files for a Java workspace).
 - Name submissions clearly: Sherlock uses the file/folder names as student identifiers in results.
 
+### Skeleton Code
+
+If you would like to upload a skeleton code file, meaning that common code that would be shared amonst all submissions, you can check the **Skeleton Code** checkbox when uploading a submission (this would usually be one file).
+
 ### Viewing and Deleting Submissions
 
 Once uploaded, submissions appear in the **Submissions** section of the workspace management page.
