@@ -17,7 +17,7 @@ This guide provides a quick reference and usage examples for all commands availa
 | `workspace delete` | `-n=<name>` | Deletes a workspace and its data. | `workspace delete -n=Assignment1` |
 | `workspace files` | `-n=<name>`<br>`-a=<path>` (add)<br>`-c` (clear)<br>`-d=<file>` (delete) | Manages files (add path, delete specific, or clear all). | `workspace files -n=Assignment1 -a=./src/data` |
 | `workspace run` | `-n=<name>`<br>`-t=<template>` | Executes a job using a template. | `workspace run -n=Assignment1 -t=JavaStrict` |
-| `workspace jobs` | `-n=<name>` (required)<br>`-j=<job_id>` (required)<br>`-d` (delete)<br>`-s` (scores)<br>`-r=<sub_id>` (report)<br>`-t=<threshold>` | Manages workspace jobs. Allows for deleting a job, viewing all submission match scores, or generating a detailed PDF plagiarism report for a specific submission using a similarity threshold. | `workspace jobs -n=Assignment1 -j=101 -r=505 -t=85` |
+| `workspace jobs` | `-n=<name>` (required)<br>`-j=<job_id>` (required)<br>`-d` (delete)<br>`-s` (scores)<br>`m=<sub_id>` (all matches for sub_id)<br>`-x=<first_sub_id>`<br>`-y=<second_sub_id>` (report)<br>`-t=<threshold>` | Manages workspace jobs. Allows for deleting a job, viewing all submission match scores, or generating a detailed PDF plagiarism report for a specific submission using a similarity threshold. | `workspace jobs -n=Assignment1 -j=101 -r=505 -t=85` |
 ## Templates
 | Command | Arguments / Flags | Description | Example |
 | :--- | :--- | :--- | :--- |
