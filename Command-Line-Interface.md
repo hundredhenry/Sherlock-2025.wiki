@@ -2,6 +2,10 @@
 
 This guide provides a quick reference and usage examples for all commands available in the Sherlock Command-Line Interface.
 
+### Notes
+
+If you intend to add a file containing skeleton code, it should be named "SKELETON CODE" (followed by the file extension).
+
 ## Dashboard
 | Command | Arguments / Flags | Description | Example |
 | :--- | :--- | :--- | :--- |
